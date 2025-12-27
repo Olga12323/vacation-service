@@ -1,0 +1,11 @@
+# IDEA
+.idea/
+*.iml
+*.iws
+
+# Maven
+target/
+
+# System
+.DS_Store
+Thumbs.db
